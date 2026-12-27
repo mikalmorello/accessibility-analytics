@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Accessibility Analytics - Testing Template</title>
+  <meta name="description" content="A test page that notices how visitors use accessibility features.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Nothing on this site may send data anywhere: connect-src and form-action are off. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#maincontent" class="skip">Skip to main content</a>
+  <header class="bar">
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </header>
+  <nav id="site-nav" aria-label="Main" inert>
+    <button type="button" class="menu-close">Close</button>
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+  <main id="maincontent" tabindex="-1">
+    <section class="main article-heading">
+      <div class="container">
+          <p class="header"><em>By </em><span class="author">Ramiro &amp; Oliva </span>· <span>June 05, 2015</span></p>
+          <h1>Invisible Ink: Accessibility Analytics Tracking</h1>
+          <h2 class="header"><strong>Tracking accessibility through the depths of the internet</strong></h2>
+       </div>
+    </section>
+    <section class="main" lang="la">
+      <div class="container">
+        <p class="note" lang="en"><strong>About this page.</strong> This is the 2015 test page for Accessibility Analytics, so the article, quotes and comments are placeholder text. The tracking is real: it counts how you move around the page, and keeps the counts in this browser only. <a href="analytics.html">See what it noticed</a>.</p>
+        <p class="first-paragraph"><span class="first-letter">L</span>orem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas varius dapibus enim, vitae imperdiet dolor egestas in. Fusce id sodales ligula, id aliquam risus.</p>
+        <p>Curabitur a elementum dui, quis imperdiet tortor. Maecenas ac enim tincidunt, ultricies est at, gravida quam. Vestibulum elementum hendrerit vulputate. Phasellus a suscipit magna, eu hendrerit nisl. Vestibulum ipsum dolor, pellentesque sed ultrices nec, mollis ac libero. Curabitur a elementum dui, quis imperdiet tortor. Maecenas ac enim tincidunt.</p>
+        <blockquote>
+          <p class="quote">“Etiam gravida sapien non massa sagittis, ac convallis nibh facilisis. Nunc in posuere purus. Aliquam tincidunt placerat risus, ac egestas mi. Sed cursus nisl sed ultricies faucibus. ” — Ramiro<sup>1</sup></p>
+        </blockquote>
+        <p>Nullam aliquet leo vitae dolor tristique, sed pretium erat tempor. Curabitur mi ex, finibus sed elit sit amet , consectetur efficitur risus., Duis sollicitudin hendrerit nibh eu malesuada. Morbi volutpat dui eu dui consectetur, eu sagittis arcu lobortis. Duis sollicitudin hendrerit nibh eu malesuada. Morbi volutpat dui eu dui consectetur, eu sagittis arcu lobortis.</p>
+        <p>AEtiam tincidunt posuere purus in elementum. Etiam facilisis mauris quam, ut sodales magna vestibulum a. Etiam tempor diam egestas, viverra arcu id, aliquam elit. Nullam turpis lorem, auctor nec erat pretium, elementum venenatis ante.</p>
+        <div class="figure">
+          <img src="media/boat.png" alt="Engraving of an ancient oared sailing ship with figures on deck" />
+          <p class="caption">Etiam facilisis mauris quam, ut sodales magna vestibulum a.</p>
+        </div>
+        <p><strong>Etiam gravida sapien non massa sagittis</strong>, ac convallis nibh facilisis. Nunc in posuere purus. Aliquam tincidunt placerat risus, ac egestas mi. Sed cursus nisl sed ultricies faucibus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean vehicula non nisi a rhoncus. Suspendisse vulputate tortor a enim sollicitudin, ut imperdiet tellus pulvinar. Nulla vulputate lorem eu turpis venenatis fringilla.</p>
+        <blockquote class="pquote">
+          <p class="pquote">Donec tristique, felis et condimentum bibendum, massa velit placerat purus, at consectetur nisl nisi quis diam.</p>
+        </blockquote>
+        <p>Etiam tincidunt posuere purus in elementum. Etiam facilisis mauris quam, ut sodales magna vestibulum a. Etiam tempor diam egestas, viverra arcu id, aliquam elit. Nullam turpis lorem, auctor nec erat pretium, elementum venenatis ante:</p>
+        <ul>
+          <li>Vel laoreet metus egestas</li>
+          <li>Maecenas ac enim tincidunt:<ul class="level2"><li>Curabitur a elementum dui, quis imperdiet tortor;</li><li>Etiam tempor diam egestas, viverra arcu id, aliquam elit; and so</li><li>Nullam turpis lorem, auctor nec erat pretium; ultricies est at, gravida quam.</li></ul></li>
+        </ul>
+        <p>Nascetur ridiculus mus. Aenean vehicula non nisi a rhoncus. Suspendisse vulputate tortor a enim sollicitudin</p>
+      </div>
+    </section>
+    <section class="main">
+      <div class="container">
+        <hr class="short">
+        <h2>Comments</h2>
+        <ul class="comment-list">
+          <li class="a-comment">
+            <h3 class="comment-header">Sample reader <span class="heading-small">Feb 25, 2015</span></h3>
+            <p class="comment">liquam tincidunt placerat risus, ac egestas mi.</p>
+          </li>
+          <li class="a-comment">
+            <h3 class="comment-header">Ramiro Oliva <span class="heading-small">Feb 13, 2015</span></h3>
+            <p class="comment">Sed cursus nisl sed ultricies faucibus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Sed cursus nisl sed ultricies faucibus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus..</p>
+          </li>
+          <li class="a-comment">
+            <h3 class="comment-header">Mikal Morello <span class="heading-small">Jan 08, 2015</span></h3>
+            <p class="comment">Etiam tincidunt posuere purus in elementum. Etiam facilisis mauris quam, ut sodales magna vestibulum a. Etiam tempor diam egestas, viverra arcu id, aliquam elit. Nullam turpis lorem, auctor nec erat pretium, elementum venenatis ante. </p>
+          </li>
+        </ul>
+        </div>
+      </section>
+      <section class="main">
+         <div class="container">
+          <hr class="short">
+          <h2>Footnotes</h2>
+          <ol class="footnote-list">
+            <li>Suspendisse vulputate tortor a enim sollicitudin Phasellus finibus non, Aliquam tincidunt placerat risus, ac egestas mi. Sed cursus nisl sed ultricies faucibus. </li>
+            <li>Morbi scelerisque dapibus sem, vel laoreet metus egestas in</li>
+            <li>Pellentesque non turpis risus. Vestibulum a enim nibh. Integer eget odio consequat, egestas quam id, molestie elit. Phasellus finibus non diam et vehicula. Phasellus faucibus libero id libero condimentum, sed auctor mauris sodales. Vivamus dapibus odio arcu, a tempor nisi tristique id.</li>
+            <li>A description by Polybius of what they were like and how they were worked.</li>
+          </ol>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Accessibility Analytics was created in 2015 by Ramiro Oliva and Mikal Morello.</p>
+  </footer>
+  <script type="module" src="js/page.js"></script>
+</body>
+</html>
