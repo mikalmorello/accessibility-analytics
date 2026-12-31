@@ -1,4 +1,5 @@
 import './menu.js';
+import './banner.js';
 import { startTracking } from './tracker.js';
 import { loadVisits, clearVisits } from './store.js';
 import { primaryInput, summarise } from './visits.js';

@@ -46,6 +46,11 @@ button {
 
 .text-probe { position: absolute; left: -100rem; top: 0; width: 10rem; height: 1px; visibility: hidden; }
 
+/* Demo data notice */
+.demo-banner { display: flex; align-items: center; justify-content: center; gap: 0.75em; padding: 0.25em 5%; font: 0.875em/1.4 var(--sans); background: #fdf3dc; border-bottom: 1px solid #8a5a00; }
+.demo-banner p { margin: 0; }
+.demo-banner button { flex: none; min-width: 2.75rem; min-height: 2.75rem; padding: 0; border: 0; background: none; font-size: 1.5rem; line-height: 1; }
+
 /* Header and menu */
 .bar { background: rgba(26, 165, 131, 0.75); padding: 0 5%; }
 .bar button, nav button { background: none; border: 0; font: 1em/1.5 var(--serif); padding: 0.6em 0; }
