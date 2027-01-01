@@ -1,5 +1,4 @@
 import './menu.js';
-import './banner.js';
 import { startTracking } from './tracker.js';
 import { loadVisits, clearVisits } from './store.js';
 import { primaryInput, summarise } from './visits.js';
@@ -34,11 +33,11 @@ function drawVisits() {
   const sample = source() === 'sample';
   const visits = sample ? sampleVisits : loadVisits();
   const note = sample
-    ? `Sample data. These ${visits.length} visits are invented, to show how the report looks.`
+    ? ''
     : `Your own ${visits.length === 1 ? 'visit' : `${visits.length} visits`}, saved in this browser.`;
   // Only when it changes, so a screen reader is not told again on every key press.
   if ($('data-note').textContent !== note) $('data-note').textContent = note;
-  $('data-note').classList.toggle('is-sample', sample);
+  $('data-note').hidden = sample;
 
   $('signals').replaceChildren(...summarise(visits).map(({ label, count, share }) => {
     const row = make('tr');
@@ -62,6 +61,12 @@ function drawVisits() {
     );
     return row;
   }));
+}
+
+// On live data there are no sample visitors to choose
+if (window.LIVE_DATA_URL) {
+  document.querySelector('input[value="mine"]').checked = true;
+  $('source').hidden = true;
 }
 
 const tracking = startTracking((visit) => {

@@ -9,6 +9,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/data-mode.js"></script>
 </head>
 <body>
   <a href="#maincontent" class="skip">Skip to main content</a>
@@ -25,7 +26,7 @@
   <main id="maincontent" tabindex="-1">
     <section class="main article-heading">
       <div class="container">
-        <h1>Analytics</h1>
+        <h1>Analytics <sup class="beta">Beta</sup></h1>
         <h2 class="header">How people use accessibility features on this site</h2>
       </div>
     </section>
@@ -37,7 +38,7 @@
         <p class="actions"><button type="button" id="clear">Clear my saved visits</button> <span role="status" id="status"></span></p>
 
         <h2>All visits</h2>
-        <fieldset class="switch">
+        <fieldset class="switch" id="source">
           <legend>Show</legend>
           <label><input type="radio" name="source" value="sample" checked> Sample visitors</label>
           <label><input type="radio" name="source" value="mine"> My visits in this browser</label>
