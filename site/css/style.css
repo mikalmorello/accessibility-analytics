@@ -47,9 +47,6 @@ button {
 .text-probe { position: absolute; left: -100rem; top: 0; width: 10rem; height: 1px; visibility: hidden; }
 
 /* Demo data notice */
-.demo-banner { display: flex; align-items: center; justify-content: center; gap: 0.75em; padding: 0.25em 5%; font: 0.875em/1.4 var(--sans); background: #fdf3dc; border-bottom: 1px solid #8a5a00; }
-.demo-banner p { margin: 0; }
-.demo-banner button { flex: none; min-width: 2.75rem; min-height: 2.75rem; padding: 0; border: 0; background: none; font-size: 1.5rem; line-height: 1; }
 
 /* Header and menu */
 .bar { background: rgba(26, 165, 131, 0.75); padding: 0 5%; }
@@ -86,6 +83,8 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; }
 /* Article heading */
 .article-heading { text-align: center; color: #1d1d1d; background: rgba(26, 165, 131, 0.75); padding: 3em 1.25em 4em; }
 .article-heading .container { max-width: 46rem; margin: 0 auto; }
+.beta { font-size: 0.3em; letter-spacing: 0.08em; text-transform: uppercase; vertical-align: super; line-height: 0; }
+html[data-mode="live"] .beta { display: none; }
 .article-heading h1 { font: 2.5em/1.1 var(--sans); margin: 0.75em 0; }
 .article-heading .header { font: 1.1em/1.6 var(--sans); margin: 0; }
 .article-heading h2.header { border-top: 1px solid; padding-top: 0.8em; }
@@ -133,7 +132,6 @@ footer { font: 0.9em/1.5 var(--sans); text-align: center; background: #fff; bord
 .switch label { padding: 0.3em 0; cursor: pointer; }
 .switch input { accent-color: var(--green); width: 1.1em; height: 1.1em; vertical-align: -0.15em; }
 .data-note { padding: 0.7em 1em; border-left: 4px solid var(--green); background: #eef7f4; }
-.data-note.is-sample { border-color: #8a5a00; background: #fdf3dc; }
 
 table { width: 100%; border-collapse: collapse; background: #fff; }
 caption { text-align: left; font-size: 1.15em; padding: 1em 0 0.5em; }

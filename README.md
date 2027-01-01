@@ -16,9 +16,12 @@ These are hints, not proof of a disability.
 
 ## Data
 
-Your own visits are kept in your browser's `localStorage` (the latest 50) and are never sent anywhere. The Analytics page also has 40 invented sample visits in `site/js/sample-data.js`, labeled as sample data.
+Your own visits are kept in your browser's `localStorage` (the latest 50) and are never sent anywhere. The Analytics page also has 40 invented sample visits in `site/js/sample-data.js`, under "Sample visitors".
 
 Collecting visits from everyone would need a server and database, a way for visitors to agree to it, and a privacy notice. The code to replace is `site/js/store.js`.
+
+One switch, `LIVE_DATA_URL` in `site/js/data-mode.js`, turns off the sample visitors, the Beta tag and the
+"Beta mode: mock data" banner. Until `store.js` is changed to use that address, each person would see only their own visits.
 
 ## Run it
 
